@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Server Monitoring Dashboard</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- Chart.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <h1>Server Monitoring</h1>
+                <p>Real-Time Server Health Dashboard</p>
+            </div>
+
+            <div class="server-status">
+                <span class="status-dot"></span>
+                Server Online
+            </div>
+        </header>
+
+        <!-- Metrics Cards -->
+        <section class="metrics">
+
+            <div class="card">
+                <h3>CPU Usage</h3>
+                <h2 id="cpu">0%</h2>
+                <p>Processor utilization</p>
+            </div>
+
+            <div class="card">
+                <h3>Memory Usage</h3>
+                <h2 id="memory">0%</h2>
+                <p id="memory-details">0 GB / 0 GB</p>
+            </div>
+
+            <div class="card">
+                <h3>Disk Usage</h3>
+                <h2 id="disk">0%</h2>
+                <p id="disk-details">0 GB / 0 GB</p>
+            </div>
+
+            <div class="card">
+                <h3>Server Uptime</h3>
+                <h2 id="uptime">Loading...</h2>
+                <p>System running time</p>
+            </div>
+
+        </section>
+
+        <!-- Charts -->
+        <section class="charts">
+
+            <div class="chart-card">
+                <h2>CPU Performance</h2>
+                <canvas id="cpuChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h2>Memory Performance</h2>
+                <canvas id="memoryChart"></canvas>
+            </div>
+
+        </section>
+
+        <!-- Network Information -->
+        <section class="network-section">
+
+            <h2>Network Monitoring</h2>
+
+            <div class="network-cards">
+
+                <div class="network-card">
+                    <h3>Upload Speed</h3>
+                    <h2 id="upload">0 KB/s</h2>
+                </div>
+
+                <div class="network-card">
+                    <h3>Download Speed</h3>
+                    <h2 id="download">0 KB/s</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Simple Server Monitoring System</p>
+            <p>Last Updated: <span id="lastUpdated">--</span></p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

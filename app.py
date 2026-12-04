@@ -34,7 +34,7 @@ def metrics():
     memory = psutil.virtual_memory()
 
     # Disk usage
-    disk = psutil.disk_usage("C:\\")
+    disk = psutil.disk_usage("/")
 
     # Server uptime
     uptime_seconds = int(time.time() - boot_time)
@@ -86,4 +86,4 @@ def metrics():
 
 # Run application
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(host="0.0.0.0", port=5000)

@@ -12,24 +12,27 @@ The Server Monitoring System is a real-time web-based dashboard developed using 
 - Visualize server performance through graphical charts.
 
 ## 🛠️ Technologies Used
+
 - Python
 - Flask
-- psutil
 - HTML
 - CSS
 - JavaScript
-- Docker
 - Chart.js
+- Docker
 - Git and GitHub
 
-## ✨ Features
-1. Real-time CPU monitoring.
-2. Memory utilization tracking.
-3. Disk usage monitoring.
-4. Server uptime calculation.
-5. Network upload and download speed monitoring.
-6. Interactive performance graphs.
-7. Docker containerization.
+## ✨ Key Features
+
+- Real-time CPU usage monitoring.
+- Memory utilization tracking.
+- Disk usage monitoring.
+- Server uptime calculation.
+- Network upload and download speed monitoring.
+- Interactive CPU and memory performance graphs.
+- Automatic dashboard updates.
+- Docker container support.
+- Dark-themed user interface.
 
 ## 📂 Project Structure
 

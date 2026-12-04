@@ -34,20 +34,20 @@ The Server Monitoring System is a real-time web-based dashboard developed using 
 - Docker container support.
 - Dark-themed user interface.
 
-## 📂 Project Structure
-
-```text
-Server-Monitoring-System/
-│
-├── app.py
-├── Dockerfile
-├── requirements.txt
-├── .gitignore
+-Server-Monitoring-System/
 │
 ├── static/
+│   ├── style.css
+│   └── script.js
 │
-└── templates/
-```
+├── templates/
+│   └── index.html
+│
+├── app.py
+├── requirements.txt
+├── Dockerfile
+├── README.md
+└── .gitignore
 
 ## 🚀 How to Run the Project
 

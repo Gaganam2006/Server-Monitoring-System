@@ -107,3 +107,10 @@ GitHub: Gaganam2006
 ## 📌 Conclusion
 
 This project provides a simple and interactive solution for monitoring server performance. It helps users understand system resource utilization and network activity through real-time visualization.
+## 📸 Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard Top](dashboard-top.png.png)
+
+### Network Monitoring and Performance
+![Dashboard Bottom](dashboard-bottom.png.png)
